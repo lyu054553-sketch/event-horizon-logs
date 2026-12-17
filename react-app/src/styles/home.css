@@ -391,3 +391,13 @@
     transition: none !important;
   }
 }
+
+.hero-portfolio {
+  position:absolute; z-index:10; top:72%; left:50%; transform:translateX(-50%);
+  display:flex; gap:16px; align-items:center; font:12px var(--font-mono);
+  letter-spacing:.14em; background:var(--color-panel); padding:10px 20px;
+  border:1px solid var(--color-line-strong); color:var(--color-text-bright);
+}
+.hero-portfolio span { color:var(--color-accent); }
+.hero-portfolio:hover { border-color:var(--color-accent); }
+@media (max-height:540px) { .hero-portfolio { left:1rem; top:auto; bottom:1rem; transform:none; } }

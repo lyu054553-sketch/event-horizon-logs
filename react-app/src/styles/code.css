@@ -25,7 +25,7 @@
   z-index: -1;
   background: radial-gradient(
     ellipse at center,
-    transparent 30%,
+    rgba(3, 7, 11, 0.64) 30%,
     rgba(3, 7, 11, 0.7) 100%
   );
   pointer-events: none;
@@ -33,7 +33,7 @@
 
 /* ── Layout ──────────────────────────────────────────────────────── */
 .code-container {
-  max-width: 1100px;
+  max-width: 1240px;
   margin: 0 auto;
   padding: 2.5rem 2rem 4rem;
 }

@@ -1,4 +1,18 @@
 {
   "buildCommand": "cd react-app && npm install && npm run build",
-  "outputDirectory": "react-app/dist"
+  "outputDirectory": "react-app/dist",
+  "rewrites": [
+    {
+      "source": "/code",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/index.html"
+    }
+  ]
 }

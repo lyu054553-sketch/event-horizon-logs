@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useI18n } from '../i18n';
-import { Reveal, Panel, Tag, PageHeader } from '../components/ui';
+import FilmShelf from '../components/FilmShelf';
+import { Reveal, Panel, Tag } from '../components/ui';
 import '../styles/code.css';
 
 interface Project {
@@ -39,11 +40,11 @@ const projects: Project[] = [
 ];
 
 export default function Code() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const [bgLoaded, setBgLoaded] = useState(false);
 
   return (
-    <div style={{ position: 'relative', minHeight: '100vh' }}>
+    <div className="code-page" style={{ position: 'relative', minHeight: '100vh' }}>
       {/* Background image — narrative layer, fades in on load */}
       <img
         src="/assets/backgrounds_code_dark_space_v2.png"
@@ -55,11 +56,8 @@ export default function Code() {
       <div className="code-vignette" />
 
       <div className="code-container">
-        <PageHeader
-          label={t('code.label')}
-          title={t('code.title')}
-          desc={t('code.desc')}
-        />
+        <FilmShelf />
+        <h2 className="film-archive">{lang === 'zh' ? '在线体验' : 'Interactive projects'}</h2>
 
         <div className="code-grid">
           {projects.map((project, i) => (

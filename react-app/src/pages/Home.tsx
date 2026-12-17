@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
+import { Link } from 'react-router-dom';
 import LeoMark from '../components/LeoMark';
 import Starfield from '../components/Starfield';
 import Navbar from '../components/Navbar';
@@ -170,6 +171,7 @@ export default function Home() {
           <LeoMark />
         </div>
 
+        <Link className="hero-portfolio" to="/code">{t('nav.code')} <span>↗</span></Link>
         {/* Descend cue */}
         <button
           type="button"

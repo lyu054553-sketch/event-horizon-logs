@@ -10,7 +10,7 @@ const BASE_I18N: Record<string, Record<string, string>> = {
     'site.title': 'THE EVENT HORIZON LOGS',
     'nav.about': 'ABOUT ME',
     'nav.about_sub': 'BIO_FUNC()',
-    'nav.code': 'CODE EXPLORATIONS',
+    'nav.code': 'PORTFOLIO',
     'nav.code_sub': 'REPOS && SNIPPETS',
     'nav.home': 'HOME',
     'nav.contact': 'CONTACT',
@@ -70,7 +70,7 @@ const BASE_I18N: Record<string, Record<string, string>> = {
     'code.label': '// Module: repos',
     'code.title': 'Code Explorations',
     'code.desc': 'Experiments at the intersection of computation and cosmology. Each project is a probe sent into the unknown.',
-    'code.btn': 'View Repo →',
+    'code.btn': 'View project →',
     'contact.label': '// Module: message_queue',
     'contact.title': 'Message Queue',
     'contact.term_out1': 'STATUS: ACCEPTING TRANSMISSIONS',
@@ -114,7 +114,7 @@ const BASE_I18N: Record<string, Record<string, string>> = {
     'site.title': '视界日志',
     'nav.about': '关于我',
     'nav.about_sub': 'BIO_FUNC()',
-    'nav.code': '代码探索',
+    'nav.code': '作品集',
     'nav.code_sub': 'REPOS && SNIPPETS',
     'nav.home': '首页',
     'nav.contact': '联系',
@@ -172,9 +172,9 @@ const BASE_I18N: Record<string, Record<string, string>> = {
     'about.dom5': '"独立产品实验室",',
     'about.dom6': '"新技术探索"',
     'code.label': '// 模块: repos',
-    'code.title': '代码探索',
+    'code.title': '作品集',
     'code.desc': '计算与宇宙学交汇处的实验。每个项目都是一枚投向未知的探测器。',
-    'code.btn': '查看仓库 →',
+    'code.btn': '体验项目 →',
     'contact.label': '// 模块: message_queue',
     'contact.title': '消息队列',
     'contact.term_out1': '状态: 正在接收信号',
@@ -236,7 +236,7 @@ const I18nContext = createContext<I18nContextValue>({
 });
 
 export function I18nProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState(() => localStorage.getItem('eh-lang') || 'en');
+  const [lang, setLangState] = useState(() => localStorage.getItem('eh-lang') || (navigator.language.startsWith('zh') ? 'zh' : 'en'));
 
   const setLang = useCallback((newLang: string) => {
     setLangState(newLang);
